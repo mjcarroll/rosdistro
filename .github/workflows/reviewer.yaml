@@ -32,4 +32,4 @@ jobs:
       env:
         HEAD_SHA: ${{ github.event.pull_request.head.sha }}
       run: git fetch origin "$HEAD_SHA"
-    - uses: ros-infrastructure/rosdistro-reviewer@main
+    - uses: mjcarroll/rosdistro-reviewer@review-demo
