@@ -5769,6 +5769,16 @@ repositories:
       url: https://github.com/wg-perception/object_recognition_msgs.git
       version: ros2
     status: maintained
+  octomap:
+    doc:
+      type: git
+      url: https://github.com/octomap/octomap.git
+      version: devel
+    source:
+      type: git
+      url: https://github.com/octomap/octomap.git
+      version: devel
+    status: maintained
   octomap_mapping:
     doc:
       type: git
